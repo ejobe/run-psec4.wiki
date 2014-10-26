@@ -1,16 +1,16 @@
 Welcome to the run-psec4 wiki!
-# PSEC4 evaluation board software -- for linux systems
+#### PSEC4 evaluation board software -- for linux systems
 
 This is linux-based software (Ubuntu and RedHat tested) for the PSEC4 eval board.
 
 [Eval board](http://hep.uchicago.edu/~eric/content/2.hardware/5.PSEC4_eval/annotated_eval2.jpg)
 
-## 1) Required Packages:
+#### 1) Required Packages:
 * g++
 * libusb-dev (need 'development headers' for USB interface)
 * gnuplot (for oscilloscope feature)
 
-## 2) Check working board [USB plugged in and +5 V powered on]:
+#### 2) Check working board [USB plugged in and +5 V powered on]:
 * Power: ~300 mA at 5 V
 * Check device:
 ```
@@ -20,7 +20,7 @@ Bus 002 Device 005: ID 6672:2920
 * LEDs: top and bottom LED should blink [1 Hz and ~10 Hz respectively] to indicate usb and chip working. Middle LED is toggled when triggered/readout.
 
 
-## 3) Add USB device read/write privileges to non-sudo user:
+#### 3) Add USB device read/write privileges to non-sudo user:
 
 Put the following line in the file [or create this file] /etc/udev/rules.d/uclab.rules:
 ```
@@ -33,7 +33,7 @@ and then
 sudo udevadm control --reload-rules
 ```
 
-## 4) Compiling:
+#### 4) Compiling:
 *  download run-psec4.tar.gz
 ```
 $ tar -xzf run-psec4.tar.gz
@@ -42,7 +42,7 @@ $ if [ ! -e cal_data ] ; then mkdir cal_data ; fi
 $ make
 ```
 
-## 5) Running:
+#### 5) Running:
 
 * Make sure a directory 'cal_data' exists
 * BNC external trigger input toggles on rising edge
