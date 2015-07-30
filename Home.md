@@ -7,7 +7,7 @@ This is linux-based software (Ubuntu and RedHat tested) for the PSEC4 eval board
 
 #### 1) Required Packages:
 * g++
-* libusb-dev (need 'development headers' for USB interface)
+* libusb-dev (libusb-devel on RedHat/SL) (need 'development headers' for USB interface)
 * gnuplot (for oscilloscope feature)
 
 #### 2) Check working board [USB plugged in and +5 V powered on]:
