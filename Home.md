@@ -93,8 +93,29 @@ $ ./bin/LogData test_data 1000 0
 
 2. hardware external (BNC input, 3.3V logic level, triggers on rising edge)
   
-  -To record data with reference to external signal, you want hardware trigger (set trig_mode to 1 in LogData or ScopeData).
+  - To record data with reference to external signal, you want hardware trigger (set trig_mode to 1 in LogData or ScopeData).
   
-  -BNC trigger input takes CMOS level; triggers on rising edge. To capture the pulse of interest in the PSEC4 window, the rising edge of the trigger signal should be close-in-time with the pulse of interest (this accounts for PCB and FPGA delays to the trigger signal)
+  - BNC trigger input takes CMOS level; triggers on rising edge. To capture the pulse of interest in the PSEC4 window, the rising edge of the trigger signal should be close-in-time with the pulse of interest (this accounts for PCB and FPGA delays to the trigger signal)
 
 3. hardware internal (self-triggering on RF SMA inputs into PSEC4)
+
+  - To use the internal ('self') trigger of the PSEC4:
+
+  - Relevant functions:
+  ```
+  ./bin/SetInternalTrig [trig_thresh] [sign]
+  ```
+  where trig_thresh 12 bit number between 0 and 4095. Trig sign indicates pulse polarity: [0] for (-) pulse, [1] for (+) pulse
+
+  ```
+  ./bin/EnableTrig [on/off] [channel]
+  ```
+  where 1=on 0=off, channel = 0 (no channel) and 1-6 (select live channel).
+
+So, for example, if you're digitizing PMT pulses on the first channel:
+./bin/SetInternalTrig 1800 1  (sets threshold to 1800 counts. pedestal is at 2048 counts)
+
+./bin/EnableTrig 1 1
+
+and look at pulses...
+./ScopeData 100 1
