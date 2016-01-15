@@ -86,5 +86,6 @@ $ ./bin/LogData test_data 1000 1
 #### 6) Triggering:
 
 * There are 3 trigger modes:
-** software
-
+1. software (trigger from PC over USB)
+2. external (BNC input, 3.3V logic level, triggers on rising edge)
+3. internal (self-triggering on RF SMA inputs into PSEC4)
