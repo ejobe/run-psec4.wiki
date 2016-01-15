@@ -99,9 +99,7 @@ $ ./bin/LogData test_data 1000 0
 
 3. hardware internal (self-triggering on RF SMA inputs into PSEC4). Inputs to PSEC4 should be < 1 Vpp!!!!
 
-  - To use the internal ('self') trigger of the PSEC4:
-
-  - Relevant functions:
+  - To use the internal ('self') trigger of the PSEC4, here are the relevant functions:
   ```
   $ ./bin/SetInternalTrig [trig_thresh] [sign]
   ``` 
@@ -111,7 +109,6 @@ $ ./bin/LogData test_data 1000 0
   $ ./bin/EnableTrig [on/off] [channel]
   ``` 
   where 1=on 0=off, channel = 0 (no channel) and 1-6 (select live channel).
-
 
   - So, for example, if you're digitizing PMT pulses on the first channel of PSEC4:
   ```
