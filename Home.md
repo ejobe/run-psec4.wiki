@@ -71,7 +71,7 @@ $ ./bin/refresh
 
 * oscilloscope, arguments: [num_frames] [trig_mode = 0 for sw, 1 for hw]
 ```
-$ ./bin/ScopeData 10 1
+$ ./bin/ScopeData 10 0
 ```
 
 * set pedestal level, arguments [value: 0-4096], where ped voltage = 1.2*value/4096
@@ -83,4 +83,8 @@ $ ./bin/SetPed 2048
 ```
 $ ./bin/LogData test_data 1000 1
 ```
+#### 6) Triggering:
+
+* There are 3 trigger modes:
+** software
 
