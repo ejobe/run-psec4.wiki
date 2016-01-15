@@ -20,7 +20,7 @@ Bus 002 Device 005: ID 6672:2920
 * LEDs: top and bottom LED should blink [1 Hz and ~10 Hz respectively] to indicate usb and chip working. Middle LED is toggled when triggered/readout.
 
 
-#### 3) Add USB device read/write privileges to non-sudo user:
+#### 3) Add USB device read/write privileges to non-sudo user [optional step]:
 
 Put the following line in the file [or create this file] /etc/udev/rules.d/uclab.rules:
 ```
