@@ -88,10 +88,13 @@ $ ./bin/LogData test_data 1000 0
 * There are 3 trigger modes:
 
 1. software (trigger from PC over USB)
+  
   - useful when saving CW signals or baseline levels (pedestals) 
 
 2. hardware external (BNC input, 3.3V logic level, triggers on rising edge)
+  
   -To record data with reference to external signal, you want hardware trigger (set trig_mode to 1 in LogData or ScopeData).
+  
   -BNC trigger input takes CMOS level; triggers on rising edge. To capture the pulse of interest in the PSEC4 window, the rising edge of the trigger signal should be close-in-time with the pulse of interest (this accounts for PCB and FPGA delays to the trigger signal)
 
 3. hardware internal (self-triggering on RF SMA inputs into PSEC4)
