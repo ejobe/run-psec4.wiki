@@ -112,15 +112,15 @@ There are 3 trigger modes:
   ``` 
      
 
-* So, for example, if you're digitizing PMT pulses on the first channel of PSEC4:
+* For example, if you're digitizing PMT pulses on the first channel of PSEC4:
   ```
   $ ./bin/SetPed 2048
   ``` 
      (sets pedestal is at 2048 counts)
   ```
-  $./bin/SetInternalTrig 1800 1  
+  $./bin/SetInternalTrig 1800 0  
   ```
-  (sets threshold to 1800 counts. pedestal is at 2048 counts)
+  (sets threshold to 1800 counts, and negative PMT pulse polarity. pedestal is at 2048 counts)
   ```
   $ ./bin/EnableTrig 1 1
   ```
