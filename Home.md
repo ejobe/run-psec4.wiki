@@ -103,14 +103,12 @@ $ ./bin/LogData test_data 1000 0
 
   - Relevant functions:
   ```
-  ./bin/SetInternalTrig [trig_thresh] [sign]
-  ```
-  where trig_thresh 12 bit number between 0 and 4095. Trig sign indicates pulse polarity: [0] for (-) pulse, [1] for (+) pulse
+  $ ./bin/SetInternalTrig [trig_thresh] [sign]
+  ``` where trig_thresh 12 bit number between 0 and 4095. Trig sign indicates pulse polarity: [0] for (-) pulse, [1] for (+) pulse
 
   ```
-  ./bin/EnableTrig [on/off] [channel]
-  ```
-  where 1=on 0=off, channel = 0 (no channel) and 1-6 (select live channel).
+  $ ./bin/EnableTrig [on/off] [channel]
+  ``` where 1=on 0=off, channel = 0 (no channel) and 1-6 (select live channel).
 
 So, for example, if you're digitizing PMT pulses on the first channel:
 ./bin/SetInternalTrig 1800 1  (sets threshold to 1800 counts. pedestal is at 2048 counts)
