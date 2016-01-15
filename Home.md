@@ -128,5 +128,5 @@ $ ./bin/LogData test_data 1000 0
 
   and look at pulses...
   ```
-  $ ./ScopeData 100 1
+  $ ./bin/ScopeData 100 1
   ```
