@@ -85,7 +85,7 @@ $ ./bin/LogData test_data 1000 0
 ```
 #### 6) Triggering:
 
-* There are 3 trigger modes:
+There are 3 trigger modes:
 
 1. software (trigger from PC over USB)
   
